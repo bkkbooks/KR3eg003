@@ -1,0 +1,308 @@
+canonical_identifier: bkk:krp/KR3eg003/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eg003/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 溫熱逢源
+  identifiers:
+    krp: KR3eg003
+  tags:
+    kr-categories: KR3eg
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eg003.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 1, filename: KR3eg003_001-jc.yaml, hash: 'sha256:4ac38ab0f7ba7a351306305e14f8da089e2a58e65f4e43f83e66fd87733474ec'}
+  - {seq: 2, filename: KR3eg003_002-jc.yaml, hash: 'sha256:bf171b5a86a710bbc93f697dbbffb93d2202c6c080e08114e86f09578fe93650'}
+  - {seq: 3, filename: KR3eg003_003-jc.yaml, hash: 'sha256:3bc652528ab0e1941171336e24b88bea1e3a92dfd1e86065864fd5ab4a12e7cc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3eg003_001-jc.markers.yaml, hash: 'sha256:869fca83b9b75d82b52c90dd761e5bdc82f8f02e9b07ae509f2fec616dd9cac2'}
+  - {seq: 2, role: markers, filename: assets/KR3eg003_002-jc.markers.yaml, hash: 'sha256:cd56a4a6e28dec0ffdf26a1ab013e0d60e923f36f6b16046e00934ddf83f483c'}
+  - {seq: 3, role: markers, filename: assets/KR3eg003_003-jc.markers.yaml, hash: 'sha256:6ed5e986e6dd9e5b595e1237b36ba8f619da814aff9e95813f6d1660c527250e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3eg003_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 15560
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eg003_jc_001-d2d2
+    span:
+    - body
+    - 2
+    - 6740
+  label: 詳註靈樞素問伏氣化溫諸條
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eg003_jc_001-d2d3
+    span:
+    - body
+    - 6740
+    - 8034
+  label: 詳註難經伏氣發溫諸條
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eg003_jc_001-d2d4
+    span:
+    - body
+    - 8034
+    - 11507
+  label: 詳註仲景伏氣化溫證治各條
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eg003_jc_001-d2d5
+    span:
+    - body
+    - 11507
+    - 13620
+  label: 附註仲景暴感暑熱證治各條
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eg003_jc_001-d2d6
+    span:
+    - body
+    - 13620
+    - 15560
+  label: 附註仲景兼感濕溫證治各條
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eg003_jc_002-d3.h1s1
+    span:
+    - body
+    - 0
+    - 10419
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3eg003_jc_002-d3d2
+    span:
+    - body
+    - 2
+    - 1914
+  label: 辨正周禹載溫熱暑疫各條
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eg003_jc_002-d3d3
+    span:
+    - body
+    - 1914
+    - 5499
+  label: 辨正蔣問齋醫略伏邪篇
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eg003_jc_002-d3d4
+    span:
+    - body
+    - 5499
+    - 8136
+  label: 辨正張石頑傷寒緒論溫熱各條
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eg003_jc_002-d3d5
+    span:
+    - body
+    - 8136
+    - 10419
+  label: 辨正吳又可溫疫論各條
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 11470
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 404
+  label: 論溫病與傷寒病情不同治法各異
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d3
+    span:
+    - body
+    - 404
+    - 823
+  label: 論伏氣發溫與暴感風溫病原不同治法各異
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d4
+    span:
+    - body
+    - 823
+    - 1563
+  label: 論伏邪外發須辨六經形證
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d5
+    span:
+    - body
+    - 1563
+    - 2182
+  label: 論溫病初發脈象舌苔本無一定
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d6
+    span:
+    - body
+    - 2182
+    - 2952
+  label: 伏溫從少陰初發證治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d7
+    span:
+    - body
+    - 2952
+    - 3282
+  label: 伏溫由少陰外達三陽證治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d8
+    span:
+    - body
+    - 3282
+    - 5206
+  label: 伏溫熱結胃腑證治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d9
+    span:
+    - body
+    - 5206
+    - 5688
+  label: 伏溫上灼肺金髮喘逆咯血咳膿證治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d10
+    span:
+    - body
+    - 5688
+    - 6169
+  label: 伏溫內燔營血發吐衄便紅等證治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d11
+    span:
+    - body
+    - 6169
+    - 7157
+  label: 伏溫外竄血絡發斑疹喉痧等證治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d12
+    span:
+    - body
+    - 7157
+    - 8464
+  label: 伏溫化熱鬱於少陰不達於陽
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d13
+    span:
+    - body
+    - 8464
+    - 9227
+  label: 伏溫化熱內陷手足厥陰發痙厥昏蒙等證
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d14
+    span:
+    - body
+    - 9227
+    - 9838
+  label: 伏溫挾濕內陷太陰發黃疸腫脹泄利等證
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d15
+    span:
+    - body
+    - 9838
+    - 10395
+  label: 伏溫陰陽淆亂見證錯雜
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d16
+    span:
+    - body
+    - 10395
+    - 10917
+  label: 伏溫外挾風寒暑濕各新邪為病
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg003_jc_003-d4d17
+    span:
+    - body
+    - 10917
+    - 11470
+  label: 伏溫兼挾氣鬱痰飲食積瘀血以及胎產經帶諸宿病
+  type: section
+  level: 2
+hash: sha256:a838788983fa28e576bc230470a0cddb2f3c518fde01eae9f10a35255b66b252
