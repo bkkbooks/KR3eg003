@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3eg003_001.yaml, hash: 'sha256:352ed37c080ecfa57953b0be5201fa6c56293e9a0d1b415b2bcd14d9bcc17b4a'}
-  - {seq: 2, filename: KR3eg003_002.yaml, hash: 'sha256:1ef4f9a4b3cebdd2478d51458a7be9c6bd6b2489a08748452396b417c9b39376'}
-  - {seq: 3, filename: KR3eg003_003.yaml, hash: 'sha256:2ad9193ff2f4b55317360bed468d097ca218193e97a8c78652ffdaf7e22361af'}
+  - {seq: 1, filename: KR3eg003_001.yaml, hash: 'sha256:4ac38ab0f7ba7a351306305e14f8da089e2a58e65f4e43f83e66fd87733474ec'}
+  - {seq: 2, filename: KR3eg003_002.yaml, hash: 'sha256:bf171b5a86a710bbc93f697dbbffb93d2202c6c080e08114e86f09578fe93650'}
+  - {seq: 3, filename: KR3eg003_003.yaml, hash: 'sha256:3bc652528ab0e1941171336e24b88bea1e3a92dfd1e86065864fd5ab4a12e7cc'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3eg003_001.markers.yaml, hash: 'sha256:efc1141e9913f1e14e61810022b1e78c1a073d430661d548531b582dbd1b8572'}
-  - {seq: 2, role: markers, filename: assets/KR3eg003_002.markers.yaml, hash: 'sha256:bb15594d14c455535236e7121f495d1ee0ecd515cdada21972377fadb7104067'}
-  - {seq: 3, role: markers, filename: assets/KR3eg003_003.markers.yaml, hash: 'sha256:85f72dba093a2efb0523d2e032db66fb8ede4312498a4db214fe9a10ec27a02f'}
+  - {seq: 1, role: markers, filename: assets/KR3eg003_001.markers.yaml, hash: 'sha256:a8abbc500097e5fe23df0fc0628552462ed51af067642930ce472a194c1b002d'}
+  - {seq: 2, role: markers, filename: assets/KR3eg003_002.markers.yaml, hash: 'sha256:ed8fbb4658c883185b169b9b8b1e6566390f51b6998e9fd5159912441303bcac'}
+  - {seq: 3, role: markers, filename: assets/KR3eg003_003.markers.yaml, hash: 'sha256:cd8330d41fde14deea28f0f2543b1a62ac4ebe5c8a9e26746571ee6d73ed1c38'}
 table_of_contents:
 - ref:
     seq: 1
@@ -305,7 +305,4 @@ table_of_contents:
   label: 伏溫兼挾氣鬱痰飲食積瘀血以及胎產經帶諸宿病
   type: section
   level: 2
-hash: sha256:358e942ed6577395565587d1858b77c767a22c1b68239efb9b5f105c79ebba77
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:10f0af104e3a9de4768d465ca85ed88ad9f7e66c14714feaab4ff2f8a78f1caf
