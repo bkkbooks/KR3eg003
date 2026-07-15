@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eg003/v1
 canonical_location: https://kanripo.org/bkk/KR3eg003/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 溫熱逢源
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3eg003_001.yaml, hash: 'sha256:4ac38ab0f7ba7a351306305e14f8da089e2a58e65f4e43f83e66fd87733474ec'}
-  - {seq: 2, filename: KR3eg003_002.yaml, hash: 'sha256:bf171b5a86a710bbc93f697dbbffb93d2202c6c080e08114e86f09578fe93650'}
-  - {seq: 3, filename: KR3eg003_003.yaml, hash: 'sha256:3bc652528ab0e1941171336e24b88bea1e3a92dfd1e86065864fd5ab4a12e7cc'}
+  - {seq: 1, filename: KR3eg003_001.yaml, hash: 'sha256:db36dbf8b7864400d49422f88325cf80e4def3002ffe62970bf6e9bd412a161f'}
+  - {seq: 2, filename: KR3eg003_002.yaml, hash: 'sha256:aecfdf3969299f51fd3f81f90d33a07e8916e42412911cd5bab659102bebd894'}
+  - {seq: 3, filename: KR3eg003_003.yaml, hash: 'sha256:71e7455ce30f711aafaa9c87378b4ad5eaf8253ad9cea033d69d3ec17117fb4d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3eg003_001.markers.yaml, hash: 'sha256:a8abbc500097e5fe23df0fc0628552462ed51af067642930ce472a194c1b002d'}
-  - {seq: 2, role: markers, filename: assets/KR3eg003_002.markers.yaml, hash: 'sha256:ed8fbb4658c883185b169b9b8b1e6566390f51b6998e9fd5159912441303bcac'}
-  - {seq: 3, role: markers, filename: assets/KR3eg003_003.markers.yaml, hash: 'sha256:cd8330d41fde14deea28f0f2543b1a62ac4ebe5c8a9e26746571ee6d73ed1c38'}
+  - {seq: 1, role: markers, filename: assets/KR3eg003_001.markers.yaml, hash: 'sha256:82da256c65af940f423e6be34726c081e8328c8d54f37014627409c54266a172'}
+  - {seq: 2, role: markers, filename: assets/KR3eg003_002.markers.yaml, hash: 'sha256:a18cd00a52051680b81e4e16284ef80562977186453cf5a22f4e684686828027'}
+  - {seq: 3, role: markers, filename: assets/KR3eg003_003.markers.yaml, hash: 'sha256:9e6f650d9ccc3ccc6b25a522aaf460f688398f54b78bb2db2d3bb247b99121bf'}
 table_of_contents:
 - ref:
     seq: 1
@@ -305,4 +305,7 @@ table_of_contents:
   label: 伏溫兼挾氣鬱痰飲食積瘀血以及胎產經帶諸宿病
   type: section
   level: 2
-hash: sha256:10f0af104e3a9de4768d465ca85ed88ad9f7e66c14714feaab4ff2f8a78f1caf
+hash: sha256:9a57df309dcb664ba7a36720ccebb0f4e44b5a669dd74c6e7015de57de1786b0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
